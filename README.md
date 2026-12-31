@@ -25,9 +25,12 @@ Then start a new session.
 | "Pick one: merge, rebase or squash." | merge, rebase, squash |
 | "If you'd like, I can also add tests." | Go ahead |
 
+When Claude offers nothing, it can show a step the turn left open in your repo, marked `⎇`: Fix the failing tests, Commit these changes or Open a pull request.
+
 - Works in the terminal and in the Claude Desktop Code tab.
 - In the terminal, type a button's number and press Enter, or press ctrl+x tab to focus the buttons.
 - Finds the choices with plain pattern matching, with no model call. An optional setting, off by default, has Haiku suggest a next step when Claude offers none.
+- Version 0.3.0 was used live on Claude Code 2.1.357 in the terminal. Mods use an early-access plugin API, so a Claude Code update can break one.
 - English only. It guesses from wording, so read a button before you click it.
 
 ## Code and full docs
